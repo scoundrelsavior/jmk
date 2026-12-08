@@ -1580,9 +1580,8 @@ margin-left:auto;
 margin-right:auto;
 }
 .featureleft {
-max-width:450px;
-float:left;
-margin-right:15px;
+margin-left:auto;
+margin-right:auto;
 }
 .andrewmountbatten {
 max-width:480px;
@@ -2052,7 +2051,7 @@ float:right;
 margin-left:15px;
 }
 .featureleft {
-max-width:500px;
+max-width:650px;
 float:left;
 margin-right:15px;
 }
@@ -2711,7 +2710,7 @@ float:right;
 margin-left:15px;
 }
 .featureleft {
-max-width:500px;
+max-width:650px;
 float:left;
 margin-right:15px;
 }
