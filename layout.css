@@ -564,8 +564,7 @@ column-gap:30px;
 margin:0px auto 20px;
 }
 footer {
-margin-top:auto;
-margin-bottom:30px;
+margin:30px auto 30px;
 }
 .footertitle {
 font-family:TrajanPro3-Regular;
@@ -1431,8 +1430,7 @@ column-gap:30px;
 margin:-40px auto 20px;
 }
 footer {
-margin-top:auto;
-margin-bottom:30px;
+margin:-50px auto 30px;
 }
 .footertitle {
 font-family:TrajanPro3-Regular;
@@ -2559,8 +2557,7 @@ column-gap:30px;
 margin:-40px auto 20px;
 }
 footer {
-margin-top:auto;
-margin-bottom:30px;
+margin:-50px auto 30px;
 }
 .footertitle {
 font-family:TrajanPro3-Regular;
@@ -3073,8 +3070,7 @@ border-width:1px 1px 1px 1px;
 max-width:1333px;
 }
 footer {
-margin-top:auto;
-margin-bottom:30px;
+margin:-50px auto 30px;
 }
 .bodytypography {
 font-family:OpenSans-Light;
